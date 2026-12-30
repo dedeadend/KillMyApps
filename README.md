@@ -10,7 +10,7 @@
 </p>
 
 
-# ❄️ KillMyApps
+# ❄️ Kill My Apps
 
 KillMyApps is an Android utility for terminating running applications through **Root** or **Shizuku**. It helps extend battery life, improve gaming performance, and free up system resources. **It also helps reduce intrusive notifications, unwanted background activity, tracking and telemetry**.
 
@@ -20,21 +20,21 @@ KillMyApps is an Android utility for terminating running applications through **
 
 ## ✨ Features
 
-- ⚡ **One-Tap Kill**: Terminate running applications with a single tap.
-- 🔰 **Killer Engine**: Choose between **Root**, **Shizuku** and **Shizuku+** as the execution layer.
-- 🔥 **Kill Levels**: Choose between **Soft**, **Deep** and **Killer** levels to control how aggressively applications are terminated.
-- 🛡️ **Source Mode**: Filter the running-app list by **User**, **Launchable** or **System** applications.
-- 🔎 **Selection Mode**: Control which applications are included in the kill operation using **Include** or **Exclude** mode.
-- 🛑 **Hide Critical Apps**: Keep critical applications out of the list by hiding essential system applications, default user apps, and KillMyApps itself.
-- ⏰ **Auto Killer**: Automatically terminate running applications when the screen turns off or at a scheduled daily time.
-- 💾 **Backup & Restore**: Back up your settings and app selections to local storage and restore them whenever needed.
-- 🫧 **Quick Settings Tile**: Run actions directly from Android Quick Settings.
-- 🧩 **Home Screen Widgets**: Choose from 9 widget variants to quickly access actions.
-- 💧 **Launcher Shortcuts**: Access Kill, Sleep and Kill+Sleep directly from your launcher.
-- 🔋 **Save Battery**: Stop unnecessary background activity that can continue consuming battery.
-- 🚀 **Improve Performance**: Free up system resources for high-demand tasks like gaming.
-- 🔒 **Enhance Privacy**: Reduce unwanted background activity from applications that do not need to remain running.
-- 🍃 **Material UI**: A simple and modern interface for managing the kill operation.
+- ⚡ **One-Tap Kill**: &nbsp; Terminate running applications with a single tap.
+- 🔰 **Killer Engine**: &nbsp; Choose between **Root**, **Shizuku** and **Shizuku+** as the execution layer.
+- 🔥 **Kill Levels**: &nbsp; Choose between **Soft**, **Deep** and **Killer** levels to control how aggressively applications are terminated.
+- 🛡️ **Source Mode**: &nbsp; Filter the running-app list by **User**, **Launchable** or **System** applications.
+- 🔎 **Selection Mode**: &nbsp; Control which applications are included in the kill operation using **Include** or **Exclude** mode.
+- 🛑 **Hide Critical Apps**: &nbsp; Keep critical applications out of the list by hiding essential system applications, default user apps, and KillMyApps itself.
+- ⏰ **Auto Killer**: &nbsp; Automatically terminate running applications when the screen turns off or at a scheduled daily time.
+- 💾 **Backup & Restore**: &nbsp; Back up your settings and app selections to local storage and restore them whenever needed.
+- 🫧 **Quick Settings Tile**: &nbsp; Run actions directly from Android Quick Settings.
+- 🧩 **Home Screen Widgets**: &nbsp; Choose from 9 widget variants to quickly access actions.
+- 💧 **Launcher Shortcuts**: &nbsp; Access Kill, Sleep and Kill+Sleep directly from your launcher.
+- 🔋 **Save Battery**: &nbsp; Stop unnecessary background activity that can continue consuming battery.
+- 🚀 **Improve Performance**: &nbsp; Free up system resources for high-demand tasks like gaming.
+- 🔒 **Enhance Privacy**: &nbsp; Reduce unwanted background activity from applications that do not need to remain running.
+- 🍃 **Material UI**: &nbsp; A simple and modern interface for managing the kill operation.
 
 
 ## ⚙️ How It Works
@@ -67,12 +67,26 @@ The selected **Kill Level** controls how aggressively applications are terminate
 - Android 9.0+ (Pie)
 - **Root** or **Shizuku** for the kill operation
 
+### Download
+
+Choose your preferred download source:
+
+<p align="left">
+  <a href="https://github.com/dedeadend/KillMyApps/releases/latest">
+    <img src="get-it-on-github.svg" width="33%" alt="Download the latest KillMyApps APK from GitHub Releases">
+  </a>
+</p>
+<p align="left">
+  <a href="https://f-droid.org/packages/dedeadend.killmyapps/">
+    <img src="get-it-on-fdroid.svg" width="33%" alt="Get KillMyApps on F-Droid">
+  </a>
+</p>
+
 ### Installation
 
-1. Download the latest APK from the [Releases Page](https://github.com/dedeadend/KillMyApps/releases/latest).
-2. Install the APK on your Android device.
-3. Grant **Root** or **Shizuku** access when requested.
-4. Enjoy 💚
+1. Install the downloaded APK on your Android device.
+2. Grant **Root** or **Shizuku** access when requested.
+3. Enjoy 💚
 
 > [!NOTE]
 > Since KillMyApps is a self-signed APK not distributed via the Google Play Store, Google Play Protect may flag it as "Unknown". As an open-source project, you can always audit the source code yourself or build the APK from source to ensure total transparency.
@@ -86,7 +100,7 @@ You can also support the development through a donation:
 
 <div align="left">
   <a href="https://nowpayments.io/donation/dedeadend" target="_blank" rel="noreferrer noopener">
-    <img src="https://nowpayments.io/images/embeds/donation-button-black.svg" height="40" alt="Crypto donation button by NOWPayments">
+    <img src="https://nowpayments.io/images/embeds/donation-button-black.svg" width="20%" alt="Crypto donation button by NOWPayments">
   </a>
 </div>
 
