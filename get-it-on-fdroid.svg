@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Get KillMyApps on F-Droid</title>
+<desc id="desc">Install KillMyApps from the F-Droid open-source app repository.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1976D2"/><stop offset="1" stop-color="#07529D"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#77C6FF" stop-opacity=".23"/><stop offset="1" stop-color="#77C6FF" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#0B3159" flood-opacity=".22"/></filter>
+</defs>
+<g filter="url(#shadow)">
+  <rect x="8" y="8" width="1184" height="284" rx="42" fill="url(#bg)"/>
+  <rect x="8" y="8" width="1184" height="142" rx="42" fill="url(#shine)"/>
+  <ellipse cx="1050" cy="40" rx="250" ry="155" fill="url(#glow)"/>
+  <path d="M920 8h230c-78 93-125 174-124 284H820c72-83 103-179 100-284z" fill="#fff" opacity=".035"/>
+</g>
+<rect x="54" y="58" width="184" height="184" rx="38" fill="#fff" fill-opacity=".13" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>
+<svg x="95" y="99" width="102" height="102" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M20.472,10.081H3.528c-0.877,0-1.589,0.711-1.589,1.589v10.59c0,0.877,0.711,1.589,1.589,1.589h16.944c0.877,0,1.589-0.711,1.589-1.589V11.67C22.061,10.792,21.349,10.081,20.472,10.081z M12,22.525c-3.066,0-5.56-2.494-5.56-5.56s2.494-5.56,5.56-5.56c3.066,0,5.56,2.494,5.56,5.56S15.066,22.525,12,22.525z M12,12.411c-2.511,0-4.554,2.043-4.554,4.554S9.489,21.519,12,21.519s4.554-2.043,4.554-4.554S14.511,12.411,12,12.411z M23.849,0.396c-0.001-0.001-0.002-0.002-0.002-0.003c-0.116-0.137-0.279-0.231-0.519-0.238c-0.202,0.005-0.391,0.097-0.512,0.259l-1.818,2.353c-0.164-0.058-0.339-0.095-0.523-0.095H3.528c-0.184,0-0.358,0.038-0.523,0.095L1.187,0.41C1.066,0.248,0.877,0.157,0.675,0.151c-0.24,0.006-0.403,0.1-0.519,0.238C0.157,0.395,0.155,0.397,0.153,0.399C0.085,0.474-0.146,0.822,0.139,1.22l1.909,2.471c-0.067,0.176-0.108,0.366-0.108,0.566v3.707c0,0.877,0.711,1.589,1.589,1.589h16.944c0.877,0,1.589-0.711,1.589-1.589V4.257c0-0.2-0.041-0.39-0.109-0.566l1.909-2.471C24.146,0.822,23.915,0.474,23.849,0.396z M6.904,8.228c-0.987,0-1.787-0.8-1.787-1.787s0.8-1.787,1.787-1.787s1.787,0.8,1.787,1.787S7.891,8.228,6.904,8.228z M17.229,8.228c-0.987,0-1.787-0.8-1.787-1.787s0.8-1.787,1.787-1.787s1.787,0.8,1.787,1.787S18.216,8.228,17.229,8.228z"/></svg>
+<path d="M282 70v160" stroke="#D9EEFF" stroke-opacity=".38" stroke-width="2"/>
+<text x="330" y="101" fill="#D9EDFF" font-family="Inter,Arial,Helvetica,sans-serif" font-size="25" font-weight="700" letter-spacing="6">GET IT ON</text>
+<text x="327" y="177" fill="#fff" font-family="Inter,Arial,Helvetica,sans-serif" font-size="74" font-weight="800" letter-spacing="-.8">F-Droid</text>
+<text x="331" y="222" fill="#EAF6FF" font-family="Inter,Arial,Helvetica,sans-serif" font-size="26" font-weight="400">Free and open-source Android app repository</text>
+<circle cx="1092" cy="150" r="47" fill="#fff" fill-opacity=".15" stroke="#fff" stroke-opacity=".18" stroke-width="2"/>
+<path d="M1073 150h36m-15-15 15 15-15 15" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

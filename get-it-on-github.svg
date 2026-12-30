@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Download KillMyApps from GitHub Releases</title>
+<desc id="desc">Download the latest KillMyApps APK directly from GitHub Releases.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171C24"/><stop offset="1" stop-color="#343D4B"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#8EA7CF" stop-opacity=".20"/><stop offset="1" stop-color="#8EA7CF" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#111820" flood-opacity=".25"/></filter>
+</defs>
+<g filter="url(#shadow)">
+  <rect x="8" y="8" width="1184" height="284" rx="42" fill="url(#bg)" stroke="#65758B" stroke-opacity=".7" stroke-width="2"/>
+  <rect x="8" y="8" width="1184" height="142" rx="42" fill="url(#shine)"/>
+  <ellipse cx="1050" cy="35" rx="260" ry="155" fill="url(#glow)"/>
+  <path d="M920 8h230c-78 93-125 174-124 284H820c72-83 103-179 100-284z" fill="#fff" opacity=".03"/>
+</g>
+<rect x="54" y="58" width="184" height="184" rx="38" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".22" stroke-width="2"/>
+<svg x="96" y="99" width="100" height="100" viewBox="0 0 16 16" aria-hidden="true"><path fill="#fff" d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/></svg>
+<path d="M282 70v160" stroke="#D9E1EC" stroke-opacity=".28" stroke-width="2"/>
+<text x="330" y="101" fill="#DCE5F2" font-family="Inter,Arial,Helvetica,sans-serif" font-size="25" font-weight="700" letter-spacing="4.7">DOWNLOAD THE LATEST APK</text>
+<text x="327" y="177" fill="#fff" font-family="Inter,Arial,Helvetica,sans-serif" font-size="67" font-weight="800" letter-spacing="-.8">GitHub Releases</text>
+<text x="331" y="222" fill="#E4EAF2" font-family="Inter,Arial,Helvetica,sans-serif" font-size="26" font-weight="400">Direct APK download from the project</text>
+<circle cx="1092" cy="150" r="47" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+<path d="M1073 150h36m-15-15 15 15-15 15" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
