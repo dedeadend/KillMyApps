@@ -73,12 +73,12 @@ Choose your preferred download source:
 
 <p align="left">
   <a href="https://github.com/dedeadend/KillMyApps/releases/latest">
-    <img src="get-it-on-github.svg" width="33%" alt="Download the latest KillMyApps APK from GitHub Releases">
+    <img src="get-it-on-github.svg" height="75" alt="Download the latest KillMyApps APK from GitHub Releases">
   </a>
 </p>
 <p align="left">
   <a href="https://f-droid.org/packages/dedeadend.killmyapps/">
-    <img src="get-it-on-fdroid.svg" width="33%" alt="Get KillMyApps on F-Droid">
+    <img src="get-it-on-fdroid.svg" height="75" alt="Get KillMyApps on F-Droid">
   </a>
 </p>
 
@@ -100,7 +100,7 @@ You can also support the development through a donation:
 
 <div align="left">
   <a href="https://nowpayments.io/donation/dedeadend" target="_blank" rel="noreferrer noopener">
-    <img src="https://nowpayments.io/images/embeds/donation-button-black.svg" width="20%" alt="Crypto donation button by NOWPayments">
+    <img src="https://nowpayments.io/images/embeds/donation-button-black.svg" height="50" alt="Crypto donation button by NOWPayments">
   </a>
 </div>
 
@@ -111,16 +111,16 @@ KillMyApps is one of the **DeDeadend** projects:
 
 <div align="left">
   <a href="https://dedeadend.github.io/projects/killmyapps/" target="_blank" rel="noreferrer noopener">
-    <img src="https://img.shields.io/static/v1?message=Website&logo=firefox&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="DeDeadend Website" />
+    <img src="https://img.shields.io/static/v1?message=Website&logo=firefox&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="DeDeadend Website" />
   </a>
   <a href="https://t.me/dedeadend_projects" target="_blank" rel="noreferrer noopener">
-    <img src="https://img.shields.io/static/v1?message=Channel&logo=telegram&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="DeDeadend Telegram Channel" />
+    <img src="https://img.shields.io/static/v1?message=Channel&logo=telegram&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="DeDeadend Telegram Channel" />
   </a>
   <a href="https://t.me/dedeadend_community" target="_blank" rel="noreferrer noopener">
-    <img src="https://img.shields.io/static/v1?message=Community&logo=telegram&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="DeDeadend Telegram Community" />
+    <img src="https://img.shields.io/static/v1?message=Community&logo=telegram&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="DeDeadend Telegram Community" />
   </a>
   <a href="https://t.me/dedeadend" target="_blank" rel="noreferrer noopener">
-    <img src="https://img.shields.io/static/v1?message=Profile&logo=telegram&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="DeDeadend Telegram Profile" />
+    <img src="https://img.shields.io/static/v1?message=Profile&logo=telegram&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="DeDeadend Telegram Profile" />
   </a>
 </div>
 
