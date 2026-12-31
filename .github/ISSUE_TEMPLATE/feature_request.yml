@@ -1,0 +1,29 @@
+
+name: "🚀 Feature Request"
+description: "Suggest a new feature or improvement for KillMyApps"
+title: "[Feature Request]: "
+labels: ["enhancement"]
+assignees:
+  - DeDeadend
+type: feature
+
+body:
+  - type: textarea
+    id: feature
+    attributes:
+      label: Describe your feature request
+      description: What would you like to see in KillMyApps, and why would it be useful?
+      placeholder: |
+        I would like to...
+
+        This would be useful because...
+    validations:
+      required: true
+
+  - type: upload
+    id: attachments
+    attributes:
+      label: Attachments
+      description: Upload screenshots, mockups or examples if available.
+    validations:
+      required: false
