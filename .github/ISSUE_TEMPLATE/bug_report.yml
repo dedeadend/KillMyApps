@@ -1,0 +1,76 @@
+
+name: "🐛 Bug Report"
+description: "Report a bug or unexpected behavior in KillMyApps"
+title: "[Bug Report]: "
+labels: ["bug"]
+assignees:
+  - DeDeadend
+type: bug
+
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and what you expected to happen.
+      placeholder: |
+        What happened?
+        What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Describe how we can reproduce this issue.
+      placeholder: |
+        1. Open KillMyApps
+        2. Go to ...
+        3. Tap ...
+        4. The issue occurs
+    validations:
+      required: false
+
+  - type: input
+    id: app_version
+    attributes:
+      label: KillMyApps version
+      placeholder: "e.g. 1.7"
+    validations:
+      required: true
+
+  - type: input
+    id: android_version
+    attributes:
+      label: Android version
+      placeholder: "e.g. Android 17"
+    validations:
+      required: true
+
+  - type: input
+    id: rom
+    attributes:
+      label: ROM
+      placeholder: "e.g. LineageOS 22.1"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: killer_engine
+    attributes:
+      label: Killer Engine
+      options:
+        - Root
+        - Shizuku
+        - Shizuku+
+    validations:
+      required: true
+
+  - type: upload
+    id: attachments
+    attributes:
+      label: Screenshots & logs
+      description: Upload screenshots, recordings or logs that help explain the issue.
+    validations:
+      required: false
